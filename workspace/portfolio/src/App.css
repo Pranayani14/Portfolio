@@ -1,0 +1,134 @@
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin-inline: auto;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: #ffffffcc;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+}
+
+.brand {
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #111;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-link {
+  color: #333;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.nav-link.active {
+  background: #f1f5f9;
+}
+
+.hero {
+  padding-block: 48px 32px;
+}
+
+.hero h1 {
+  font-size: 2.25rem;
+  margin: 0 0 8px 0;
+}
+
+.hero h3 {
+  margin: 0 0 8px 0;
+}
+
+.highlight {
+  font-size: 2rem;
+}
+
+.hero-grid {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.portrait {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.intro p {
+  margin: 0 0 12px 0;
+}
+
+.content {
+  padding-block: 36px;
+}
+
+.stack p { margin: 0 0 16px 0; }
+
+.muted { color: #64748b; }
+
+.quote {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid rgba(0,0,0,0.06);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+}
+
+.contact-card { margin-top: 16px; }
+
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contact-list li { padding: 8px 0; }
+
+.site-footer {
+  margin-top: auto;
+  border-top: 1px solid rgba(0,0,0,0.06);
+  background: #fff;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+}
+
+.socials { display: flex; gap: 10px; list-style: none; padding: 0; margin: 0; }
+.socials a { color: #111; font-size: 26px; display: inline-flex; }
